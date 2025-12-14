@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Halloween Party Invitation</title>
+    <style>
+        /* 1. Thiết lập chung (Màu sắc chủ đạo: Đen - Cam - Trắng) */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000; /* Nền đen */
+            font-family: 'Courier New', Courier, monospace; /* Font chữ kiểu máy đánh chữ cũ */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        /* 2. Khung thiệp mời */
+        .card {
+            position: relative;
+            width: 400px;
+            height: 600px;
+            background: linear-gradient(to bottom, #1a1a1a, #000);
+            border: 2px solid #ff6600; /* Viền màu cam */
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 20px #ff6600; /* Hiệu ứng phát sáng màu cam */
+        }
+
+        /* 3. Mặt trăng (Hình tròn lớn) */
+        .moon {
+            width: 200px;
+            height: 200px;
+            background-color: #ffffe0; /* Trắng ngà */
+            border-radius: 50%;
+            margin: 50px auto 20px;
+            box-shadow: 0 0 50px #fff; /* Trăng phát sáng */
+            position: relative;
+            z-index: 1;
+        }
+
+        /* 4. Dòng chữ tiêu đề (Có hiệu ứng rung) */
+        h1 {
+            color: #ff6600; /* Chữ màu cam */
+            font-size: 40px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px #fff;
+            margin: 0;
+            animation: spookyShake 0.5s infinite; /* Gọi animation rung */
+        }
+
+        p {
+            color: white;
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        /* 5. Con ma (Tượng trưng) - Di chuyển qua lại */
+        .ghost {
+            font-size: 50px;
+            position: absolute;
+            bottom: 50px;
+            left: 20px;
+            animation: ghostMove 5s infinite linear;
+        }
+
+        /* --- CÁC HIỆU ỨNG CHUYỂN ĐỘNG (KEYFRAMES) --- */
+        
+        /* Hiệu ứng rung rinh cho chữ */
+        @keyframes spookyShake {
+            0% { transform: rotate(0deg); }
+            25% { transform: rotate(2deg); }
+            50% { transform: rotate(0deg); }
+            75% { transform: rotate(-2deg); }
+            100% { transform: rotate(0deg); }
+        }
+
+        /* Hiệu ứng ma bay qua lại */
+        @keyframes ghostMove {
+            0% { left: 0px; opacity: 0; }
+            20% { opacity: 1; }
+            80% { opacity: 1; }
+            100% { left: 350px; opacity: 0; }
+        }
+        
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="moon"></div>
+        
+        <p>YOU ARE INVITED TO A</p>
+        <h1>Halloween<br>Party</h1>
+        
+        <div class="ghost">👻</div>
+    </div>
+
+</body>
+</html>
